@@ -1,0 +1,26 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" 
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0">
+    <modelVersion>4.0.0</modelVersion>ion>
+  <groupId>com.hzcode</groupId>
+  <artifactId>com.hzcode</artifactId>
+  <version>0.0.1-SNAPSHOT</version>
+  <name>Hibernate</name>
+  
+<dependencies>
+	<dependency>
+    	<groupId>org.hibernate</groupId>  
+    	<artifactId>hibernate-core</artifactId>
+    	<version>7.1.5.Final</version>
+	</dependency>
+
+<!-- https://mvnrepository.com/artifact/com.mysql/mysql-connector-j -->
+<dependency>
+    <groupId>com.mysql</groupId>
+    <artifactId>mysql-connector-j</artifactId>
+    <version>9.5.0</version>
+</dependency>
+
+ </dependencies>
+  
+</project>
